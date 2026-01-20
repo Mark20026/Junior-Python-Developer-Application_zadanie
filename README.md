@@ -30,7 +30,7 @@ Clone or download this repository to your local machine, then create a virtual e
 python -m venv venv
 
 # Activate virtual environment (Windows)
-.\venv\Scripts\activate
+.\venv\bin\activate
 
 ### 2. Install Dependencies
 pip install requests beautifulsoup4
@@ -54,5 +54,6 @@ The resulting leaflets.json file follows this structure:
 
 ## Final Checklist Before Submission
 File Placement: Verify all four .py files are in their correct directories.
+
 
 Clean Run: Execute the script one last time to ensure leaflets.json is generated without errors.
